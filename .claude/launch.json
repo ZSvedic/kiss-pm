@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {"name": "kiss-pm", "runtimeExecutable": "python3", "runtimeArgs": ["kiss-pm/issues.py", "serve", "--name", "Zel"], "port": 4747, "autoPort": true}
+  ]
+}
