@@ -15,6 +15,7 @@ Human attention is scarce and AI work is cheap. So the skill tells Claude to spe
 - **A kanban board** in the Claude Code preview pane. The first column, "Needs you", is your queue.
 - **A page per issue.** A decision shows its options side by side, each with a picture and a Pick button.
 - **Your clicks are saved** into the Markdown file and signed in its thread. Claude reads them with `git diff`.
+- **You can add things too**: file an issue with + New, tick a `- [ ]` box, paste a screenshot into an issue.
 
 ![A decision with two options](docs/issue.png)
 
@@ -43,6 +44,8 @@ Claude runs these for you. You can run them too, from inside your repo:
 | `issues.py new decision "Title"` | Takes the next ID and writes a new issue file |
 | `issues.py done HRN031 -m "outcome"` | Moves the issue and its pictures to `issues/done/` |
 | `issues.py list` | Short table of open issues |
+| `issues.py shot HRN031 http://localhost:5173/` | Saves a screenshot of that URL into `issues/pics/` (needs Chrome) |
+| `issues.py renumber <file>` | Gives an issue a new ID, after two git branches took the same one |
 | `issues.py serve` | The board at `/`, one issue at `/HRN031` |
 
 The server answers only on your own machine and writes only inside `issues/`.
